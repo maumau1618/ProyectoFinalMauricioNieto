@@ -17,20 +17,6 @@ This repository contains a public-safe template for an end-to-end MLOps workflow
    - Notebook workflow
    - Cloud Run Job workflow
 
-## Public-Safe Contents
-
-Use these files for a public repository:
-
-- [comandos.md](comandos.md): Sanitized setup and deployment commands with placeholders.
-- [notebooks/train_model_public.ipynb](notebooks/train_model_public.ipynb): Public training notebook template.
-- [notebooks/pipeline_prediction_public.ipynb](notebooks/pipeline_prediction_public.ipynb): Public inference pipeline notebook template.
-- [artifacts/scripts_publicos/01_create_input_table.sql](artifacts/scripts_publicos/01_create_input_table.sql)
-- [artifacts/scripts_publicos/02_create_predictions_table.sql](artifacts/scripts_publicos/02_create_predictions_table.sql)
-- [artifacts/scripts_publicos/03_create_aux_table.sql](artifacts/scripts_publicos/03_create_aux_table.sql)
-- [cloud_run_job/main.py](cloud_run_job/main.py): Cloud Run Job entrypoint that submits Vertex pipeline jobs.
-
-Private/local files are excluded via [ .gitignore ](.gitignore).
-
 ## Repository Structure
 
 - [cloud_run_job/](cloud_run_job/): Job launcher for Vertex pipeline submission
@@ -63,13 +49,3 @@ The launcher in [cloud_run_job/main.py](cloud_run_job/main.py) expects these env
 - PREDICTIONS_TABLE
 - AUX_TABLE
 - MODEL_GCS_URI
-
-## Security Notes
-
-- Do not commit real project IDs, service-account emails, local file paths, credential files, or bucket names.
-- Keep using placeholders in public docs and notebooks.
-- Validate [ .gitignore ](.gitignore) before each commit.
-
-## License
-
-Add your preferred license before publishing (for example, MIT or Apache-2.0).
