@@ -1,0 +1,12 @@
+ipykernel
+numpy>=1.24,<2.0
+pandas>=1.5,<3.0
+seaborn>=0.12,<0.14
+scikit-learn>=1.2,<1.5
+kfp>=2.6,<3.0
+google-cloud-aiplatform>=1.71,<2.0
+google-cloud-bigquery>=3.20,<4.0
+google-cloud-storage>=2.14,<3.0
+joblib>=1.3,<2.0
+pyarrow>=14,<20.0
+db-dtypes>=1.2,<2.0

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets and local credentials
+*.key
+*.pem
+*.p12
+*.secrets*
+*.secret
+*.env
+.env.*
+*.json
+
+# Keep generated/personal command files out of public repo
+comandos_personales.md
+artifacts/scripts_personales/
+notebooks/pipeline_prediction_model.ipynb
+notebooks/pipeline_prediction.json
+notebooks/train_model.ipynb
+
+# Local artifacts and data
+artifacts/data/
+artifacts/model/
+*.parquet
+*.joblib
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Docs/assets that may contain personal metadata
+Proyecto.pdf
+Proyecto_Final.png
